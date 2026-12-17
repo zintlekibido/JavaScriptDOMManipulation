@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>
+      #profileCard {
+        max-width: 320px;
+        margin: 40px auto;
+        padding: 24px;
+        border-radius: 12px;
+        border: 2px solid #332a2a;
+        background-color: #ffffff;
+        text-align: center;
+        font-family: Arial, sans-serif;
+      }
+
+      #profileCard.active-status {
+        background-color: #ffffff;
+        border-color: #f889cd;
+      }
+
+      #profileImage {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .btn-group {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 16px;
+      }
+    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamic Profile Card</title>
+  </head>
+  <body>
+    <div id="profileCard">
+      <img
+        id="profileImage"
+        src="c:\Users\Admin\Downloads\pink jane doe.jpg"
+        alt="Profile Picture"
+      />
+      <h2 id="profileName">Yui Moi</h2>
+      <p id="profileRole">Software Developer</p>
+      <p id="profileBio">
+        Passionate about coding and learning new technologies.
+      </p>
+      <div class="btn-group">
+        <button id="updateNameBtn">Update Name</button>
+        <button id="updateRoleBtn">Update Role</button>
+        <button id="toggleStatusBtn">Toggle Active Status</button>
+        <button id="changeImageBtn">Change Image</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
